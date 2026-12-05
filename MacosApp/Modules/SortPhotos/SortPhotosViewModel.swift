@@ -8,11 +8,10 @@ final class SortPhotosViewModel {
     var sourceFolderURL: URL?
     var targetFolderURL: URL?
     var isRenameFileWithDateFormat = true
-    var isFixMetadata = true
+    var isFixMetadata = false
     var isCreateFolderStruct = true
     var isSetCustomDate = false
     var selectedDate = Date()
-    var isRemoveOriginalFile = false
     let session = PhotoOperationSession()
 
     var inProgress: Bool { session.status.isActive }
@@ -62,7 +61,6 @@ final class SortPhotosViewModel {
         guard !isSelectingTarget else { return }
         let source = sourceFolderURL
         let target = targetFolderURL
-        let removeOriginal = isRemoveOriginalFile
         let customDate = isSetCustomDate ? selectedDate : nil
         var options: SorterEngine.Options = []
         if isRenameFileWithDateFormat { options.insert(.renameFiles) }
@@ -88,14 +86,6 @@ final class SortPhotosViewModel {
                 self.log(LocalizedMessage(key: "target_folder_not_writable"))
                 return .failed
             }
-            if removeOriginal {
-                let sourceWritable = await self.folderAccess.validateWritable(source)
-                guard !Task.isCancelled else { return .cancelled }
-                guard sourceWritable else {
-                    self.log(LocalizedMessage(key: "source_folder_not_writable"))
-                    return .failed
-                }
-            }
             let sourceScoped = source.startAccessingSecurityScopedResource()
             let targetScoped = target.startAccessingSecurityScopedResource()
             defer {
@@ -104,7 +94,7 @@ final class SortPhotosViewModel {
             }
             let configuration = SorterEngine.Configure.builder(input: source, output: target)
                 .options(selectedOptions)
-                .disposition(removeOriginal ? .move : .keepOriginal)
+                .disposition(.keepOriginal)
                 .concreteDate(customDate)
                 .build()
             let (events, continuation) = AsyncStream<Event>.makeStream()

@@ -30,7 +30,7 @@ final class AboutTests: XCTestCase {
         XCTAssertEqual(Set(links.map(\.id)).count, links.count, "GUI and CLI links need distinct identities")
         for (id, address) in [
             ("gui_repository", "https://github.com/andrey-torlopov/Sorta"),
-            ("repository", "https://github.com/andrey-torlopov/PhotoSorterCLI")
+            ("repository", "https://github.com/andrey-torlopov/PhotoSorterCLI/releases")
         ] {
             let link = try XCTUnwrap(links.first(where: { $0.id == id }))
             let action = AboutLinkAction()

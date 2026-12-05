@@ -22,10 +22,10 @@ struct ConvertDNGtoHeicView: View {
                     }
 
                     GlassCard {
-                        GlassToggleRow(
-                            title: localizer("remove_original_file"),
-                            isOn: $viewModel.isDeleteOriginal
-                        )
+                        Text(localizer("originals_preserved_notice"))
+                            .font(DesignSystem.Typography.body)
+                            .foregroundStyle(Colors.textSecondary)
+                            .frame(maxWidth: .infinity, alignment: .leading)
                     }
 
                     Button(localizer("convert_button")) {

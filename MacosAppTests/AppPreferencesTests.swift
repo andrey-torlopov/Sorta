@@ -80,7 +80,7 @@ final class AppPreferencesTests: XCTestCase {
         let model = SortPhotosViewModel()
         coordinator.sortViewModel = model
         model.sourceFolderURL = FileManager.default.temporaryDirectory
-        model.isRemoveOriginalFile = true
+        model.isSetCustomDate = true
         let previousPath = coordinator.path
         let previousSource = coordinator.sourceURL
         let (started, signal) = AsyncStream<UUID>.makeStream()
@@ -99,7 +99,7 @@ final class AppPreferencesTests: XCTestCase {
         XCTAssertTrue(coordinator.sortViewModel === model)
         XCTAssertEqual(coordinator.path, previousPath)
         XCTAssertEqual(coordinator.sourceURL, previousSource)
-        XCTAssertTrue(model.isRemoveOriginalFile)
+        XCTAssertTrue(model.isSetCustomDate)
         XCTAssertEqual(model.session.status, .running)
         XCTAssertTrue(model.session.acceptsEvents(for: id))
         model.session.cancel()

@@ -1197,13 +1197,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Before processing your entire photo collection, first try a small set of file copies and leave “Delete after processing” turned off. Check the results carefully: open the photographs, make sure they were processed as expected, and verify that the original files are still there. Only when you are completely satisfied with the results should you process all your photos, keeping a backup of the originals."
+            "value" : "Before processing your entire photo collection, first try a small set of file copies. Check the results carefully: open the photographs, make sure they were processed as expected, and verify that the original files are still there. Sorta keeps source files when sorting and converting; delete files yourself only after checking the results. Keep a separate backup of the originals before processing your entire archive."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Прежде чем массово обрабатывать все фотографии, сначала попробуйте обработать небольшой набор копий файлов и не включайте пункт «Удалить после обработки». Внимательно проверьте результат: откройте фотографии, убедитесь, что всё обработано так, как вы ожидали, а исходные файлы сохранились. Только и только тогда, когда результат вас полностью устроит, переходите к обработке всех фото, сохранив резервную копию оригиналов."
+            "value" : "Прежде чем массово обрабатывать все фотографии, сначала попробуйте обработать небольшой набор копий файлов. Внимательно проверьте результат: откройте фотографии, убедитесь, что всё обработано так, как вы ожидали, а исходные файлы сохранились. При сортировке и конвертации Sorta сохраняет исходники; удаляйте ненужные файлы самостоятельно только после проверки результата. Перед обработкой всего архива сохраните отдельную резервную копию оригиналов."
           }
         }
       }
@@ -1616,23 +1616,6 @@
         }
       }
     },
-    "remove_original_file" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Delete after processing"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Удалить после обработки"
-          }
-        }
-      }
-    },
     "retry_button" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -2037,23 +2020,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Недостаточно прав для доступа к папке."
-          }
-        }
-      }
-    },
-    "sort_photos_remove_original_files" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Delete after processing"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Удалить после обработки"
           }
         }
       }
@@ -2489,13 +2455,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "CLI for macOS"
+            "value" : "Command-Line Utility"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "CLI для macOS"
+            "value" : "Консольная утилита"
           }
         }
       }
@@ -2506,13 +2472,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Run the same photo operations from the macOS terminal."
+            "value" : "If you have used Terminal before, you may find PhotoSorterCLI more convenient. Install it separately; releases and installation instructions are on GitHub."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Те же операции с фотографиями через терминал macOS."
+            "value" : "Если вы хотя бы раз пользовались Терминалом, PhotoSorterCLI может оказаться удобнее. Утилита устанавливается отдельно; релизы и инструкция по установке доступны на GitHub."
           }
         }
       }
@@ -2632,6 +2598,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Исходный код Sorta"
+          }
+        }
+      }
+    },
+    "originals_preserved_notice" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Original files are kept. After checking the results, you can delete files you no longer need yourself."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Исходные файлы сохраняются. После проверки результата вы можете самостоятельно удалить ненужные файлы."
           }
         }
       }

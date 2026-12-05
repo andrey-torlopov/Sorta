@@ -6,7 +6,7 @@
 
 *[Русский](README-ru.md)*
 
-[Quick start](Docs/en/quick-start.md) · [Documentation](Docs/en/index.md) · [Command-line version](Docs/en/cli.md) · [Support the developer](https://boosty.to/andreytorlopov)
+[Download for Mac](https://andrey-torlopov.github.io/Sorta/en/) · [Quick start](Docs/en/quick-start.md) · [Documentation](Docs/en/index.md) · [Command-line version](Docs/en/cli.md) · [Support the developer](https://boosty.to/andreytorlopov)
 
 ## Why Sorta exists
 
@@ -25,7 +25,7 @@ Your photographs matter more than a tidy directory. Start with a small set of **
 - **macOS 15.1 or later**, **Apple Silicon**. Sorta is a native Mac application, not an iPhone or iPad app.
 - **Russian and English** interface and documentation. Change the app language in Settings.
 - **System, Light and Dark** appearance, with your choice saved between launches.
-- The source code is public. A **free Mac App Store release is being prepared**; a public repository does not mean the app is available in the store.
+- [Download Sorta 1.0.1 for Mac](https://github.com/andrey-torlopov/Sorta/releases/download/v1.0.1/Sorta-1.0.1-arm64.dmg) · [Website](https://andrey-torlopov.github.io/Sorta/en/) · [Release and SHA-256](https://github.com/andrey-torlopov/Sorta/releases/tag/v1.0.1). Apple has notarized the Developer ID signed disk image.
 
 [Run the project from source →](Docs/en/development.md) · [Release status and verified limits →](Docs/en/releases.md)
 
@@ -34,7 +34,7 @@ Your photographs matter more than a tidy directory. Start with a small set of **
 1. Make a small test copy of your photographs and choose an empty destination folder.
 2. Read the first-launch information. **Close** becomes available after 30 seconds; the same text remains in **Help → Important Information**.
 3. Choose the test folder, open **Sort photos**, and select the destination.
-4. Keep **Create folder structure in destination** enabled and **Delete after processing** disabled. Review the renaming and file-date options before starting.
+4. Keep **Create folder structure in destination** enabled. Source files are always kept. Review the renaming and file-date options before starting.
 5. Run the operation. Open the results, check names and dates, and confirm that the originals are still present. Only then move on to your archive, with a backup.
 
 Turning folder-structure creation off uses each file's source directory; it does not create a flat copy in the selected destination. Date tools change file attributes, not every embedded EXIF field. [Quick start and operation details →](Docs/en/quick-start.md)
@@ -53,14 +53,14 @@ Conversion is not a backup. Check image quality and metadata before deleting ori
 
 ## Prefer Terminal?
 
-[PhotoSorterCLI](https://github.com/andrey-torlopov/PhotoSorterCLI) uses the same [PhotoSorterCore](https://github.com/andrey-torlopov/PhotoSorterCore) engine through macOS Terminal. The CLI also exposes operations such as PNG → HEIC and date/name checking. The prepared **0.2.0** version adds RU/EN; these commands apply to that version after it becomes available:
+[PhotoSorterCLI](https://github.com/andrey-torlopov/PhotoSorterCLI) uses the same [PhotoSorterCore](https://github.com/andrey-torlopov/PhotoSorterCore) engine through macOS Terminal. The CLI also exposes operations such as PNG → HEIC and date/name checking. Choose a language when launching the CLI:
 
 ```sh
 photos-sorter-cli --language en
 photos-sorter-cli --language ru
 ```
 
-The CLI is a separate program; Sorta does not require it. The new CLI package is still completing its release checks. [CLI guide and distribution status →](Docs/en/cli.md)
+[CLI releases](https://github.com/andrey-torlopov/PhotoSorterCLI/releases) are available separately.
 
 ## Documentation
 

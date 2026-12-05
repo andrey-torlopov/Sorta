@@ -47,10 +47,6 @@ struct SortPhotosView: View {
                                 title: localizer("sort_photos_create_folder_structure"),
                                 isOn: $viewModel.isCreateFolderStruct
                             )
-                            GlassToggleRow(
-                                title: localizer("remove_original_file"),
-                                isOn: $viewModel.isRemoveOriginalFile
-                            )
 
                             if !viewModel.isFixMetadata {
                                 GlassToggleRow(
@@ -62,6 +58,10 @@ struct SortPhotosView: View {
                             if viewModel.isSetCustomDate {
                                 DateSelectionView(selectedDate: $viewModel.selectedDate)
                             }
+
+                            Text(localizer("originals_preserved_notice"))
+                                .font(DesignSystem.Typography.caption)
+                                .foregroundStyle(Colors.textSecondary)
                         }
                     }
 

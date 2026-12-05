@@ -6,17 +6,17 @@ Sorta processes files in folders you select on your Mac. It does not import your
 
 ## Keep a separate copy of your photographs
 
-Start with copies of a small, representative sample. Leave **deletion after processing disabled** and, for the first sorting run, leave **folder structure enabled** and select a separate destination. Open the results and check their names, dates, appearance, and destination before processing a larger collection.
+Start with copies of a small, representative sample. For the first sorting run, leave **folder structure enabled** and select a separate destination. Open the results and check their names, dates, appearance, and destination before processing a larger collection.
 
-Sorta has no built-in backup or undo for file operations. Cancellation stops further work where the operation supports it; it does not roll back files already written, moved, or changed. A successful operation log is not a substitute for checking the output or keeping an independent backup.
+Sorta has no built-in backup or undo for file operations. Cancellation stops further work where the operation supports it; it does not roll back files already written or changed. A successful operation log is not a substitute for checking the output or keeping an independent backup.
 
 ## What an operation can change
 
 | Operation | Effect on files |
 |---|---|
-| Sorting | Copies files by default, with optional renaming and date-based folders. Enabling removal of originals changes the disposition to moving files. |
+| Sorting | Keeps source files and copies the results, with optional renaming and date-based folders. Delete unwanted originals yourself only after checking the results. |
 | Sorting without folder structure | Uses each file's original directory. This setting does **not** create a flat collection in the selected destination. |
-| DNG → HEIC | Reads DNG files recursively and writes HEIC results into the selected root folder. It does not reproduce the source subfolder tree. Optional deletion removes the source after successful conversion. |
+| DNG → HEIC | Reads DNG files recursively and writes HEIC results into the selected root folder. It does not reproduce the source subfolder tree. DNG source files are always kept. |
 | Date correction | Changes filesystem dates and the file's content-creation-date attribute. It does not rewrite EXIF `DateTimeOriginal`. A manually chosen date is applied to the selected operation. |
 
 Conversion is not a promise to preserve every RAW property or every metadata field. Compare results using files from your own camera or workflow. See [operation details and limitations](features.md).

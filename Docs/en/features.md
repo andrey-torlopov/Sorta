@@ -2,7 +2,7 @@
 
 [Русский](../ru/features.md) · [Documentation](index.md) · [Quick start](quick-start.md) · [CLI](cli.md)
 
-Sorta provides three folder-based actions on **macOS 15.1+ with Apple Silicon**. This page describes the current source; see [release status](releases.md) for distribution information. Start with a small set of copies and keep deletion disabled, as shown in the [quick start](quick-start.md).
+Sorta provides three folder-based actions on **macOS 15.1+ with Apple Silicon**. This page describes the current source; see [release status](releases.md) for distribution information. Start with a small set of copies, as shown in the [quick start](quick-start.md).
 
 ## Sort photos
 
@@ -13,10 +13,9 @@ Choose a source and target folder. The sorter reads supported media in the sourc
 | **Rename files to date format** | Uses the date-based name format, for example `2026-06-15--14-30.jpg`. |
 | **Fix metadata (creation/modification dates)** | Updates file date attributes on the resulting file using an available date. |
 | **Create folder structure in destination** | Organizes output inside the target as `Photos/Year/Month` or `Videos/Year/Month`. |
-| **Delete after processing** | Off: keep source files and copy the output. On: move files from the source. |
 | **Set custom date** | Available when automatic metadata correction is turned off; applies the selected date to the resulting file's attributes. |
 
-Renaming, date correction and folder structure start enabled. Deletion starts disabled.
+Renaming and folder structure start enabled. Date correction and a custom date start disabled; enable them only when you intend those changes. Source files are always kept. Delete unwanted originals yourself only after checking the results.
 
 **The folder-structure setting determines where sorting output goes.** When it is disabled, the operation uses each file's existing source folder. Keep it enabled to place output in the selected target. If a resulting path is identical to its source, that file may stay in place without creating a new copy.
 
@@ -26,7 +25,7 @@ Date-based names and folders use the date found during analysis. A custom date c
 
 Select a folder containing DNG files. The converter also finds DNG files in subfolders and writes the HEIC results into the **selected root folder**. It does not reproduce the source subfolder hierarchy. Name collisions receive a numeric suffix.
 
-**Delete after processing** is off by default. If enabled, a DNG source is removed after its conversion succeeds. Keep it off while checking image quality, orientation and dates.
+DNG originals are always kept. Check image quality, orientation and dates before deleting unwanted source files yourself.
 
 HEIC conversion uses lossy compression. The implementation carries supported image metadata and file dates into the result, but the available metadata and rendered image can differ. Keep DNG originals for RAW editing and archival purposes. The GUI has no PNG-to-HEIC action; that operation is available in the [CLI companion](cli.md).
 

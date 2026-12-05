@@ -5,7 +5,6 @@ import PhotoSorterCore
 @Observable
 final class ConvertDNGtoHeicContentViewModel {
     var folderURL: URL?
-    var isDeleteOriginal = false
     var logs: [OperationLogEntry] = []
     let session = PhotoOperationSession()
 
@@ -44,7 +43,6 @@ final class ConvertDNGtoHeicContentViewModel {
     func runConvert() async {
         guard !isSelectingFolder else { return }
         let folder = folderURL
-        let deleteOriginal = isDeleteOriginal
         guard session.start({ [weak self] id in
             guard let self else { return .failed }
             guard let folder else {
@@ -74,7 +72,7 @@ final class ConvertDNGtoHeicContentViewModel {
                 await UnifiedConvertManager().convertToHEIC(
                     from: .dng,
                     folderURL: folder,
-                    deleteOriginalFile: deleteOriginal,
+                    deleteOriginalFile: false,
                     stateHandler: handler
                 )
             }

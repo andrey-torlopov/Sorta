@@ -2,6 +2,10 @@
 
 *[English](../en/releases.md)*
 
+**5 декабря 2026 года.** [Sorta 1.0.1 (4)](https://github.com/andrey-torlopov/Sorta/releases/tag/v1.0.1) доступна для прямой установки на Mac с Apple Silicon и macOS 15.1 или новее. Образ DMG и приложение подписаны Developer ID, прошли нотаризацию Apple и проверку Gatekeeper. [Страница загрузки](https://andrey-torlopov.github.io/Sorta/).
+
+## Предыдущие сборки
+
 **Зафиксировано 14 ноября 2026 года.** Исходники Sorta опубликованы. Публичный выпуск в Mac App Store ещё не выполнен. Локальный кандидат GUI, прежняя загрузка в Apple и отдельный выпуск CLI — разные результаты работы.
 
 ## Sorta 1.0.0 (2): публичные исходники, локальный архив

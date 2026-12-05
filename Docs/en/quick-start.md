@@ -32,17 +32,17 @@ Processing includes supported files in subfolders. Symbolic links are skipped. T
 
 Choose **Sort photos**, then **Choose target folder** and select the empty destination.
 
-For the first run, keep **Create folder structure in destination** enabled and **Delete after processing** disabled. Review **Rename files to date format** and **Fix metadata (creation/modification dates)** according to the result you want, then click **Run**.
+For the first run, keep **Create folder structure in destination** enabled. Review **Rename files to date format** and **Fix metadata (creation/modification dates)** according to the result you want, then click **Run**.
 
-With folder structure enabled, output is organized under `Photos/Year/Month` and `Videos/Year/Month` in the target. Deletion is off by default; sorting copies files instead of moving them. [Features](features.md) explains what happens when the folder-structure option is disabled.
+With folder structure enabled, output is organized under `Photos/Year/Month` and `Videos/Year/Month` in the target. Sorting keeps source files and copies the results. [Features](features.md) explains what happens when the folder-structure option is disabled.
 
 ## 5. Inspect the result
 
-Read the operation messages, open several output files, and compare their appearance, names and dates with the test sources. Keep **Delete after processing** off until the results suit your needs and your backup is confirmed. Only then expand to a larger set.
+Read the operation messages, open several output files, and compare their appearance, names and dates with the test sources. Source files are kept. Delete unwanted originals yourself only after checking the results and your backup. Only then expand to a larger set.
 
 Use **Cancel** if you need to stop. Sorta may finish the current file before it stops; wait for the final state. Completed changes are retained. When processing has ended, **Back to start** returns to source selection.
 
-For DNG conversion, keep deletion off and compare HEIC quality with the RAW source. HEIC uses lossy compression and does not preserve the editing flexibility of DNG. **Fix dates** updates files in the selected working folder, so use copies for that action too.
+DNG conversion keeps the originals; compare HEIC quality with the RAW source. HEIC uses lossy compression and does not preserve the editing flexibility of DNG. **Fix dates** updates files in the selected working folder, so use copies for that action too.
 
 ## 6. Choose language and appearance
 

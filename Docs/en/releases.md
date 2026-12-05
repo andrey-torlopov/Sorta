@@ -2,6 +2,10 @@
 
 *[Русский](../ru/releases.md)*
 
+**December 5, 2026.** [Sorta 1.0.1 (4)](https://github.com/andrey-torlopov/Sorta/releases/tag/v1.0.1) is available for direct installation on Apple Silicon Macs with macOS 15.1 or later. Both the disk image and app are Developer ID signed, notarized by Apple, and verified by Gatekeeper. [Download page](https://andrey-torlopov.github.io/Sorta/en/).
+
+## Earlier builds
+
 **Recorded on November 14, 2026.** Sorta's source is public. A public Mac App Store release has not been completed. The local GUI candidate, the earlier Apple upload, and the separate CLI release are different deliverables.
 
 ## Sorta 1.0.0 (2): public source, local archive

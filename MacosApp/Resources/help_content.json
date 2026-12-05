@@ -10,9 +10,9 @@
     
     "how_to_use_text": "Позволяет перевести файлы из одного формата в другой.",
     
-    "converter_text": "Конвертер преобразует DNG в HEIC со сжатием с потерями. Размер файла, качество и доступные метаданные могут измениться; HEIC не заменяет исходный RAW для дальнейшей обработки.\n\n⚠️ Важно: Сначала обработайте небольшой набор копий, оставьте удаление оригиналов выключенным и сравните результат с исходниками. Обрабатывайте весь архив только после проверки.",
+    "converter_text": "Конвертер преобразует DNG в HEIC со сжатием с потерями. Размер файла, качество и доступные метаданные могут измениться; HEIC не заменяет исходный RAW для дальнейшей обработки.\n\n⚠️ Важно: Сначала обработайте небольшой набор копий, сравните результат с исходниками. Sorta сохраняет DNG; удалить ненужные файлы после проверки можно самостоятельно. Обрабатывайте весь архив только после проверки.",
     
-    "sorting_text": "Переименование по дате и времени (рекомендуется). Исправляются метаданные. Все даты устанавливаются в одном формате (дата создания фото):\n\nАлгоритм работает просто: смотрим все даты и берём минимальную. Как правило, это самое корректное значение. Создаётся структура в формате Photos/Год/Месяц или Videos/Год/Месяц.",
+    "sorting_text": "По умолчанию включены переименование по дате и создание структуры Photos/Год/Месяц или Videos/Год/Месяц. Исходные файлы сохраняются; удалить ненужные файлы после проверки можно самостоятельно. Исправление метаданных и установка своей даты выключены — включайте их только сознательно.\n\nПри включённом исправлении метаданных приложение выбирает самую раннюю доступную дату и применяет её к файловым датам результата. EXIF DateTimeOriginal не переписывается. Сначала проверьте небольшой набор копий.",
     
     "qa_text": "Приложение автоматически добавит индекс к имени файла. Например, если три фото сняты в одну минуту, файлы будут выглядеть так:\n\n2025-01-02--12-13.jpg\n2025-01-02--12-13_1.jpg\n2025-01-02--12-13_2.jpg"
   },
@@ -28,9 +28,9 @@
     
     "how_to_use_text": "Allows you to convert files from one format to another.",
     
-    "converter_text": "The converter changes DNG files to HEIC using lossy compression. File size, quality, and available metadata may change; HEIC does not replace the original RAW for further editing.\n\n⚠️ Important: Start with a small set of copies, leave deletion of originals turned off, and compare the results with the sources. Process your entire archive only after checking the results.",
+    "converter_text": "The converter changes DNG files to HEIC using lossy compression. File size, quality, and available metadata may change; HEIC does not replace the original RAW for further editing.\n\n⚠️ Important: Start with a small set of copies, compare the results with the sources. Sorta keeps DNG originals; you can delete unwanted files yourself after checking. Process your entire archive only after checking the results.",
     
-    "sorting_text": "Renaming by date and time (recommended). Fixes metadata. All timestamps are set in a uniform format (photo creation date):\n\nThe algorithm works simply: it checks all timestamps and selects the earliest one, which is usually the most accurate. A folder structure is created in the format Photos/Year/Month or Videos/Year/Month.",
+    "sorting_text": "Date-based renaming and the Photos/Year/Month or Videos/Year/Month folder structure are enabled by default. Source files are kept; delete unwanted files yourself only after checking the results. Metadata correction and a custom date are disabled; enable them only when you intend those changes.\n\nWith metadata correction enabled, the app selects the earliest available date and applies it to the output file dates. EXIF DateTimeOriginal is not rewritten. Start with a small set of copies.",
     
     "qa_text": "The app automatically adds an index to the filename. For example, if three photos were taken in the same minute, the files will look like this:\n\n2025-01-02--12-13.jpg\n2025-01-02--12-13_1.jpg\n2025-01-02--12-13_2.jpg"
   }
