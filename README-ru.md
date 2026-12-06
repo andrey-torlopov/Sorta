@@ -6,7 +6,7 @@
 
 *[English](README.md)*
 
-[Скачать для Mac](https://andrey-torlopov.github.io/Sorta/) · [Быстрый старт](Docs/ru/quick-start.md) · [Документация](Docs/ru/index.md) · [Консольная версия](Docs/ru/cli.md) · [Поддержать разработчика](https://boosty.to/andreytorlopov)
+[Скачать для Mac](https://andrey-torlopov.github.io/Sorta/) · [Справка Sorta](https://andrey-torlopov.github.io/Sorta/help/) · [Быстрый старт](Docs/ru/quick-start.md) · [Документация](Docs/ru/index.md) · [Консольная версия](Docs/ru/cli.md) · [Поддержать разработчика](https://boosty.to/andreytorlopov)
 
 ## Зачем нужна Sorta
 
@@ -25,7 +25,7 @@ Sorta помогает привести архив в порядок на Mac: �
 - **macOS 15.1 и новее**, **Apple Silicon**. Sorta — приложение для Mac, не для iPhone или iPad.
 - Интерфейс и документация **на русском и английском**. Язык приложения переключается в настройках.
 - **Системная, светлая и тёмная** темы. Выбор сохраняется между запусками.
-- [Скачать Sorta 1.0.1 для Mac](https://github.com/andrey-torlopov/Sorta/releases/download/v1.0.1/Sorta-1.0.1-arm64.dmg) · [Сайт](https://andrey-torlopov.github.io/Sorta/) · [Релиз и SHA-256](https://github.com/andrey-torlopov/Sorta/releases/tag/v1.0.1). Образ DMG подписан Developer ID и прошёл нотаризацию Apple.
+- [Скачать Sorta 1.0.2 для Mac](https://github.com/andrey-torlopov/Sorta/releases/download/v1.0.2/Sorta-1.0.2-arm64.dmg) · [Сайт](https://andrey-torlopov.github.io/Sorta/) · [Релиз и SHA-256](https://github.com/andrey-torlopov/Sorta/releases/tag/v1.0.2). Образ DMG подписан Developer ID и прошёл нотаризацию Apple.
 
 [Запуск из исходников →](Docs/ru/development.md) · [Статус выпуска и проверки →](Docs/ru/releases.md)
 

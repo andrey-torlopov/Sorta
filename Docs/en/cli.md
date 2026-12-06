@@ -4,17 +4,9 @@
 
 [PhotoSorterCLI](https://github.com/andrey-torlopov/PhotoSorterCLI) provides interactive photo tools in macOS Terminal. It shares [PhotoSorterCore](https://github.com/andrey-torlopov/PhotoSorterCore) with Sorta and is installed separately. Sorta works without the CLI.
 
-The GUI has three action cards. The CLI exposes six menu operations, including PNG conversion and a filename/date check that have no separate GUI action. The commands, language options and input defaults below describe the **prepared CLI 0.2.0 candidate**.
+Choose **CLI** on the main screen in Sorta and open the [PhotoSorterCLI repository](https://github.com/andrey-torlopov/PhotoSorterCLI). Under [Releases](https://github.com/andrey-torlopov/PhotoSorterCLI/releases), download the Apple Silicon installer. For version 1.0.0 the file is `photos-sorter-cli-1.0.0-arm64.pkg`. Open it and follow the installer. The CLI requires macOS 15.0 or later.
 
-## Requirements and availability
-
-The CLI requires **macOS 15.0 or later**; the first packaged candidate targets **Apple Silicon (arm64)**. Sorta's GUI requirement is macOS 15.1+.
-
-As of **14 November 2026**, public CLI `main` is still **0.1.0**. A signed **0.2.0** package has been prepared, while its source/tag publication, notarization and public package release remain pending. Follow the [CLI repository](https://github.com/andrey-torlopov/PhotoSorterCLI) and [release status](releases.md) for publication. The current public source does not establish support for the 0.2.0 options or safe input defaults described here.
-
-## Start CLI 0.2.0 when available
-
-First confirm that **0.2.0 or a newer version has actually been published**, then follow that version’s installation or source-build instructions. For an older copy, use its matching documentation. After obtaining 0.2.0, the following commands check its version/help and open the English interface:
+## Start in Terminal
 
 ```sh
 photos-sorter-cli --version
@@ -37,9 +29,9 @@ The packaged executable is intended for `/usr/local/bin/photos-sorter-cli`. A pa
 | 5 | Check filename dates against internal dates | Reports name/date mismatches without changing the checked files. |
 | 6 | Convert PNG to HEIC | Converts PNG files, with the same optional source deletion as DNG conversion. |
 
-Choose **0** to exit the menu. Folder scans include subfolders. DNG/PNG conversion collects output in the selected root folder. Sorting uses the destination tree when folder structure is enabled; without it, each file's existing folder is used. [GUI file-behavior details](features.md) describe the shared date and format boundaries.
+Choose **7** to change the menu language. Choose **0** to exit the menu. Folder scans include subfolders. DNG/PNG conversion collects output in the selected root folder. Sorting uses the destination tree when folder structure is enabled; without it, each file's existing folder is used. [GUI file-behavior details](features.md) describe the shared date and format boundaries.
 
-## Language and input in 0.2.0
+## Language and input in 1.0.0
 
 Use `--language ru` or `--language en`; `--lang` is an alias. The choice applies to that invocation and is not saved. CLI language selection is independent of Sorta's Settings.
 

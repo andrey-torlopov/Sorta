@@ -2279,6 +2279,57 @@
         }
       }
     },
+    "welcome_cli_description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the same photo tools in Terminal, install PhotoSorterCLI separately. Its GitHub repository has the download and installation instructions."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Для работы с фотографиями в Терминале можно отдельно установить PhotoSorterCLI. На GitHub доступны утилита и инструкция по установке."
+          }
+        }
+      }
+    },
+    "welcome_cli_install" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Installation on GitHub"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Установка на GitHub"
+          }
+        }
+      }
+    },
+    "welcome_support_developer" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Support the developer on Boosty"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Поддержать автора на Boosty"
+          }
+        }
+      }
+    },
     "welcome_subtitle" : {
       "extractionState" : "manual",
       "localizations" : {

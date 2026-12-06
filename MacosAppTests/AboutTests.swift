@@ -42,6 +42,17 @@ final class AboutTests: XCTestCase {
         }
     }
 
+    func testWelcomeLinksUseTheSelectedLanguageAndCLIInstallationRepository() {
+        XCTAssertEqual(URL(string: SortaWebLinks.help(for: .ru))?.absoluteString,
+                       "https://andrey-torlopov.github.io/Sorta/help/")
+        XCTAssertEqual(URL(string: SortaWebLinks.help(for: .en))?.absoluteString,
+                       "https://andrey-torlopov.github.io/Sorta/en/help/")
+        XCTAssertEqual(URL(string: SortaWebLinks.cliRepository)?.absoluteString,
+                       "https://github.com/andrey-torlopov/PhotoSorterCLI")
+        XCTAssertEqual(URL(string: SortaWebLinks.boosty)?.absoluteString,
+                       "https://boosty.to/andreytorlopov")
+    }
+
     func testAvatarIsIncludedInTheApplicationBundle() {
         XCTAssertNotNil(NSImage(named: "DeveloperAvatar"), "The developer avatar must decode from the app asset catalog")
     }

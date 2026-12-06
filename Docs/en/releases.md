@@ -2,6 +2,8 @@
 
 *[Русский](../ru/releases.md)*
 
+**December 6, 2026.** [Sorta 1.0.2 (5)](https://github.com/andrey-torlopov/Sorta/releases/tag/v1.0.2) adds a Boosty support button, [English help](https://andrey-torlopov.github.io/Sorta/en/help/), and a sheet on the main screen explaining how to get [PhotoSorterCLI](https://github.com/andrey-torlopov/PhotoSorterCLI).
+
 **December 5, 2026.** [Sorta 1.0.1 (4)](https://github.com/andrey-torlopov/Sorta/releases/tag/v1.0.1) is available for direct installation on Apple Silicon Macs with macOS 15.1 or later. Both the disk image and app are Developer ID signed, notarized by Apple, and verified by Gatekeeper. [Download page](https://andrey-torlopov.github.io/Sorta/en/).
 
 ## Earlier builds

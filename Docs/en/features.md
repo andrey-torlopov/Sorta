@@ -56,6 +56,10 @@ The operation screen shows progress and error messages. **Cancel** requests a st
 
 After the operation ends, **Back to start** clears the current workflow so you can choose another source. File-operation logs are not a backup of the photographs.
 
+## Main-screen links
+
+The coffee cup opens Boosty. The help button opens the [Sorta guide](https://andrey-torlopov.github.io/Sorta/en/help/) in the selected app language. **CLI** opens a sheet about the Terminal tool with a link to [PhotoSorterCLI](https://github.com/andrey-torlopov/PhotoSorterCLI).
+
 ## Language, appearance and developer links
 
 Open **Settings** from the main screen or with **Command-,**. Choose System, Light or Dark appearance, and Русский or English. These choices are saved locally and update app-owned windows, Help, Important Information, dates and existing log messages without restarting a task.

@@ -44,6 +44,89 @@ struct WelcomeView: View {
             }
             .padding(.horizontal, DesignSystem.Spacing.screenEdge)
         }
+        .safeAreaInset(edge: .top, alignment: .leading) {
+            WelcomeShortcuts()
+                .padding(.leading, DesignSystem.Spacing.l)
+                .padding(.top, DesignSystem.Spacing.s)
+        }
+    }
+}
+
+private struct WelcomeShortcuts: View {
+    @Environment(\.appLocalizer) private var localizer
+    @State private var showsCLI = false
+
+    var body: some View {
+        HStack(spacing: DesignSystem.Spacing.s) {
+            if let url = URL(string: SortaWebLinks.boosty) {
+                Link(destination: url) {
+                    Label(localizer("welcome_support_developer"), systemImage: "cup.and.saucer")
+                }
+                .labelStyle(.iconOnly)
+                .help(localizer("welcome_support_developer"))
+                .accessibilityIdentifier("welcome-boosty")
+            }
+
+            if let url = URL(string: SortaWebLinks.help(for: localizer.language)) {
+                Link(destination: url) {
+                    Label(localizer("help_menu_title"), systemImage: "questionmark.circle")
+                }
+                .labelStyle(.iconOnly)
+                .help(localizer("help_menu_title"))
+                .accessibilityIdentifier("welcome-help")
+            }
+
+            Button { showsCLI = true } label: {
+                Label {
+                    Text(verbatim: "CLI")
+                } icon: {
+                    Image(systemName: "terminal")
+                }
+            }
+            .help(localizer("about_cli_repository"))
+            .accessibilityLabel(localizer("about_cli_repository"))
+            .accessibilityIdentifier("welcome-cli")
+        }
+        .buttonStyle(.bordered)
+        .controlSize(.small)
+        .sheet(isPresented: $showsCLI) {
+            CLIInformationView()
+        }
+    }
+}
+
+private struct CLIInformationView: View {
+    @Environment(\.appLocalizer) private var localizer
+    @Environment(\.dismiss) private var dismiss
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: DesignSystem.Spacing.l) {
+            Label {
+                Text(verbatim: "PhotoSorterCLI")
+            } icon: {
+                Image(systemName: "terminal")
+            }
+            .font(DesignSystem.Typography.sectionHeader)
+
+            Text(localizer("welcome_cli_description"))
+                .fixedSize(horizontal: false, vertical: true)
+                .accessibilityIdentifier("cli-description")
+
+            HStack {
+                if let url = URL(string: SortaWebLinks.cliRepository) {
+                    Link(destination: url) {
+                        Label(localizer("welcome_cli_install"), systemImage: "arrow.up.right.square")
+                    }
+                    .accessibilityIdentifier("cli-repository")
+                }
+                Spacer()
+                Button(localizer("close_button")) { dismiss() }
+                    .keyboardShortcut(.cancelAction)
+                    .accessibilityIdentifier("cli-close")
+            }
+        }
+        .padding(DesignSystem.Spacing.xxl)
+        .frame(width: 440)
     }
 }
 

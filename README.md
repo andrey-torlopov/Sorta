@@ -6,7 +6,7 @@
 
 *[Русский](README-ru.md)*
 
-[Download for Mac](https://andrey-torlopov.github.io/Sorta/en/) · [Quick start](Docs/en/quick-start.md) · [Documentation](Docs/en/index.md) · [Command-line version](Docs/en/cli.md) · [Support the developer](https://boosty.to/andreytorlopov)
+[Download for Mac](https://andrey-torlopov.github.io/Sorta/en/) · [Sorta Help](https://andrey-torlopov.github.io/Sorta/en/help/) · [Quick start](Docs/en/quick-start.md) · [Documentation](Docs/en/index.md) · [Command-line version](Docs/en/cli.md) · [Support the developer](https://boosty.to/andreytorlopov)
 
 ## Why Sorta exists
 
@@ -25,7 +25,7 @@ Your photographs matter more than a tidy directory. Start with a small set of **
 - **macOS 15.1 or later**, **Apple Silicon**. Sorta is a native Mac application, not an iPhone or iPad app.
 - **Russian and English** interface and documentation. Change the app language in Settings.
 - **System, Light and Dark** appearance, with your choice saved between launches.
-- [Download Sorta 1.0.1 for Mac](https://github.com/andrey-torlopov/Sorta/releases/download/v1.0.1/Sorta-1.0.1-arm64.dmg) · [Website](https://andrey-torlopov.github.io/Sorta/en/) · [Release and SHA-256](https://github.com/andrey-torlopov/Sorta/releases/tag/v1.0.1). Apple has notarized the Developer ID signed disk image.
+- [Download Sorta 1.0.2 for Mac](https://github.com/andrey-torlopov/Sorta/releases/download/v1.0.2/Sorta-1.0.2-arm64.dmg) · [Website](https://andrey-torlopov.github.io/Sorta/en/) · [Release and SHA-256](https://github.com/andrey-torlopov/Sorta/releases/tag/v1.0.2). Apple has notarized the Developer ID signed disk image.
 
 [Run the project from source →](Docs/en/development.md) · [Release status and verified limits →](Docs/en/releases.md)
 

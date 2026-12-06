@@ -2,6 +2,8 @@
 
 *[English](../en/releases.md)*
 
+**6 декабря 2026 года.** [Sorta 1.0.2 (5)](https://github.com/andrey-torlopov/Sorta/releases/tag/v1.0.2) добавляет на главный экран кнопку поддержки на Boosty, [справку на русском](https://andrey-torlopov.github.io/Sorta/help/) и окно с описанием [PhotoSorterCLI](https://github.com/andrey-torlopov/PhotoSorterCLI) и ссылкой для установки.
+
 **5 декабря 2026 года.** [Sorta 1.0.1 (4)](https://github.com/andrey-torlopov/Sorta/releases/tag/v1.0.1) доступна для прямой установки на Mac с Apple Silicon и macOS 15.1 или новее. Образ DMG и приложение подписаны Developer ID, прошли нотаризацию Apple и проверку Gatekeeper. [Страница загрузки](https://andrey-torlopov.github.io/Sorta/).
 
 ## Предыдущие сборки

@@ -4,11 +4,11 @@
 
 ## Русский
 
-Дата обновления: **5 декабря 2026 года**.
+Дата обновления: **6 декабря 2026 года**.
 
 Разработчик: **Andrey Torlopov**. Контакт по вопросам конфиденциальности: [mail@torlopov.dev](mailto:mail@torlopov.dev).
 
-Sorta обрабатывает фотографии и связанные файлы в выбранных вами папках на Mac. Учётная запись не нужна. Эта политика относится к версии 1.0.1 (4) для прямой установки на Mac. См. [состояние выпуска](Docs/ru/releases.md).
+Sorta обрабатывает фотографии и связанные файлы в выбранных вами папках на Mac. Учётная запись не нужна. Эта политика относится к версии 1.0.2 (5) для прямой установки на Mac. См. [состояние выпуска](Docs/ru/releases.md).
 
 ### Какие данные использует приложение
 
@@ -28,7 +28,7 @@ Sorta обрабатывает фотографии и связанные фай
 
 ### Внешние ссылки и поддержка
 
-Ссылки Boosty и GitHub открываются во внешнем браузере. Публичные страницы исходников, поддержки и этой политики предназначены для размещения на GitHub; при их открытии обработка данных обращения к сайту регулируется правилами GitHub. Для Boosty действуют его собственные правила.
+Кнопка с чашкой открывает Boosty в браузере. Справка открывает сайт Sorta на GitHub Pages. В окне CLI можно открыть репозиторий PhotoSorterCLI на GitHub. Публичные страницы исходников, поддержки и этой политики предназначены для размещения на GitHub; при их открытии обработка данных обращения к сайту регулируется правилами GitHub. Для Boosty действуют его собственные правила.
 
 Ссылка поддержки открывает почтовое приложение. Вы сами выбираете содержимое и отправляете письмо. Разработчик получает адрес электронной почты, имя отправителя, текст и вложения, которые вы добровольно передали, для ответа и разбора обращения. Доставку и хранение писем обеспечивает ваш и принимающий почтовый сервис. Приложение не отправляет такую переписку автоматически.
 
@@ -40,11 +40,11 @@ Sorta обрабатывает фотографии и связанные фай
 
 ## English
 
-Last updated: **December 5, 2026**.
+Last updated: **December 6, 2026**.
 
 Developer: **Andrey Torlopov**. Privacy contact: [mail@torlopov.dev](mailto:mail@torlopov.dev).
 
-Sorta processes photographs and related files in folders you select on your Mac. No account is required. This policy covers version 1.0.1 (4) distributed directly for Mac. See [release status](Docs/en/releases.md).
+Sorta processes photographs and related files in folders you select on your Mac. No account is required. This policy covers version 1.0.2 (5) distributed directly for Mac. See [release status](Docs/en/releases.md).
 
 ### Data used by the application
 
@@ -64,7 +64,7 @@ Available local files can be processed without the internet. iCloud Drive, netwo
 
 ### External links and support
 
-Boosty and GitHub links open an external browser. Public source, support and privacy pages are intended to be hosted on GitHub; GitHub's rules govern website access data when you open them. Boosty's own rules apply to its website.
+The coffee button opens Boosty in a browser. Help opens the Sorta website on GitHub Pages. The CLI sheet links to PhotoSorterCLI on GitHub. Public source, support and privacy pages are intended to be hosted on GitHub; GitHub's rules govern website access data when you open them. Boosty's own rules apply to its website.
 
 The support link opens your email application. You choose the content and send the message yourself. The developer receives the email address, sender name, message and attachments you voluntarily provide to respond to and investigate your request. Your and the receiving email services handle delivery and storage. The application does not send this correspondence automatically.
 
