@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f3ee">
+  <title>Sorta Help for Mac</title>
+  <meta name="description" content="Install Sorta, organize a photo archive by date, convert DNG to HEIC, and repair file dates on your Mac.">
+  <link rel="canonical" href="https://andrey-torlopov.github.io/Sorta/en/help/">
+  <link rel="alternate" hreflang="ru" href="https://andrey-torlopov.github.io/Sorta/help/">
+  <link rel="alternate" hreflang="en" href="https://andrey-torlopov.github.io/Sorta/en/help/">
+  <link rel="alternate" hreflang="x-default" href="https://andrey-torlopov.github.io/Sorta/help/">
+  <link rel="icon" type="image/png" href="../../site-assets/icon.png">
+  <link rel="stylesheet" href="../../site-assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap">
+    <a class="brand" href="../"><img src="../../site-assets/icon.png" width="40" height="40" alt="">Sorta</a>
+    <nav class="sections" aria-label="Navigation"><a href="../">App overview</a></nav>
+    <nav class="langs" aria-label="Help language"><a lang="ru" hreflang="ru" href="../../help/">RU</a><span aria-hidden="true">/</span><a lang="en" hreflang="en" href="./" aria-current="page">EN</a></nav>
+  </header>
+  <main id="main" class="guide wrap">
+    <h1>Sorta Help</h1>
+    <nav class="guide-topics" aria-label="Help topics">
+      <a href="#install">Getting started</a>
+      <a href="#sort">Sort by date</a>
+      <a href="#convert">DNG to HEIC</a>
+      <a href="#dates">File dates</a>
+      <a href="#cli">Terminal (CLI)</a>
+    </nav>
+    <section id="install">
+      <h2>Getting started</h2>
+      <ol>
+        <li><a href="https://github.com/andrey-torlopov/Sorta/releases/download/v1.0.2/Sorta-1.0.2-arm64.dmg">Download the disk image</a> for Apple Silicon Macs running macOS 15.1 or later. Open the DMG and drag Sorta into Applications.</li>
+        <li>Open Sorta and read the first-launch guide. The Close button becomes available after 30 seconds.</li>
+        <li>Start by copying a few photos into a separate folder. Select that folder in Sorta and choose an operation.</li>
+      </ol>
+      <p>In the upper-left corner of the main screen, the coffee cup opens the <a href="https://boosty.to/andreytorlopov">developer’s Boosty page</a>. The help button opens this guide, and CLI opens a window with instructions for the Terminal tool.</p>
+    </section>
+    <section id="sort">
+      <h2>Sort by date</h2>
+      <p>Choose Sort photos, select an empty destination folder, and enable folder structure. Sorta copies photos into <code>Photos/year/month</code> and videos into <code>Videos/year/month</code>. Turn on date-based renaming if you also want the date in each filename.</p>
+      <p>Turning off folder structure places output in each file’s source folder. After the run, check a few files in Finder. Sorta keeps the originals.</p>
+    </section>
+    <section id="convert">
+      <h2>Convert DNG to HEIC</h2>
+      <p>Select a folder containing DNG images and start conversion. Sorta includes subfolders and writes HEIC copies into the selected folder itself. When filenames match, the new output gets a numeric suffix.</p>
+      <p>The original DNG files stay in place. HEIC uses lossy compression. Keep the DNG files for future RAW editing.</p>
+    </section>
+    <section id="dates">
+      <h2>Repair file dates</h2>
+      <p>Try this operation on copies first. Sorta changes file creation and modification dates in place in the selected folder and its subfolders. Automatic repair uses the earliest available date. If you know the correct date, set it manually. The embedded EXIF capture date is preserved.</p>
+      <p>Cancel stops further processing. Changes to files already processed are kept.</p>
+    </section>
+    <section id="cli">
+      <h2>Work in Terminal</h2>
+      <p>PhotoSorterCLI is a separate interactive tool for processing a photo archive in Terminal. Open Releases on the <a href="https://github.com/andrey-torlopov/PhotoSorterCLI">PhotoSorterCLI GitHub page</a>, then download and install the PKG. Run <code>photos-sorter-cli --language en</code> and choose an operation from the menu.</p>
+    </section>
+  </main>
+  <footer class="wrap"><span>Developed by Andrey Torlopov</span><a href="mailto:mail@torlopov.dev">Support</a><a href="https://github.com/andrey-torlopov/Sorta">GitHub ↗</a></footer>
+</body>
+</html>

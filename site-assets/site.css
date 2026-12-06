@@ -72,6 +72,17 @@ h3 { font-size: 23px; letter-spacing: -.04em; }
 .closing p { max-width: 570px; }
 footer { border-top: 1px solid var(--line); gap: 24px; padding-block: 34px; font-size: 14px; color: var(--muted); }
 footer span { margin-right: auto; }
+.guide-link { margin-top: 24px; }
+.guide { padding-block: clamp(42px, 6vw, 78px); }
+.guide h1 { margin-top: 0; font-size: clamp(46px, 7vw, 88px); }
+.guide h2 { font-size: clamp(27px, 3vw, 38px); }
+.guide-topics { flex-wrap: wrap; gap: 8px 26px; padding-block: 26px; }
+.guide-topics a { color: var(--accent); }
+.guide section { max-width: 76ch; border-top: 1px solid var(--line); padding-block: 26px; }
+.guide section p, .guide ol { margin-block: 14px 0; }
+.guide ol { padding-left: 1.4em; }
+.guide li + li { margin-top: 9px; }
+.guide code { font-size: .92em; overflow-wrap: anywhere; }
 @media (max-width: 850px) {
   .wrap { width: calc(100% - 56px); }
   .hero { gap: 22px; }
